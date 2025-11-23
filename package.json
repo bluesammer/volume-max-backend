@@ -1,0 +1,24 @@
+{
+  "name": "volume-max2-backend",
+  "version": "1.0.0",
+  "description": "Backend server for Volume Max2 Chrome Extension - Stripe premium integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "stripe",
+    "chrome-extension",
+    "premium",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "stripe": "^14.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
